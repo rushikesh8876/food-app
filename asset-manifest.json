@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/food-app/static/css/main.883b2757.css",
+    "main.js": "/food-app/static/js/main.d727c21e.js",
+    "static/media/Dish.jpg": "/food-app/static/media/Dish.fa7f1923c00d65d43ecf.jpg",
+    "static/media/Plates.jpg": "/food-app/static/media/Plates.ce10924edd26f63f18d1.jpg",
+    "static/media/sub.jpg": "/food-app/static/media/sub.41da0d0e83337bc3047c.jpg",
+    "static/media/burger.jpg": "/food-app/static/media/burger.9c0e86c23fce92d4e391.jpg",
+    "index.html": "/food-app/index.html",
+    "main.883b2757.css.map": "/food-app/static/css/main.883b2757.css.map",
+    "main.d727c21e.js.map": "/food-app/static/js/main.d727c21e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.883b2757.css",
+    "static/js/main.d727c21e.js"
+  ]
+}
